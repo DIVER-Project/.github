@@ -6,8 +6,9 @@ We build foundation models for brain recordings: intracranial EEG (iEEG) and sca
 
 | Paper | Venue | Code and models |
 |---|---|---|
-| **DIVER-1.5:** [Rethinking Self-Supervised Learning for Intracranial EEG: Electrode-Origin Prediction](https://openreview.net/forum?id=JRCs5DMSdV) | ICLR 2027 | Coming soon |
+| **DIVER-1.5** (also called PUPPET): [Rethinking Self-Supervised Learning for Intracranial EEG: Electrode-Origin Prediction](https://openreview.net/forum?id=JRCs5DMSdV) | ICLR 2027 | Coming soon |
 | **DIVER-1:** [Scaling Intracranial EEG Foundation Models for Transferable Representations](https://arxiv.org/abs/2512.19097) | arXiv preprint | [Code](https://github.com/DIVER-Project/DIVER-1), [models](https://huggingface.co/DIVER-Project/DIVER-1) |
+| **DIVER-0:** [A Fully Channel Equivariant EEG Foundation Model](https://arxiv.org/abs/2507.14141) | ICML 2025 GenBio workshop (spotlight) | |
 
 ## DIVER-1
 
@@ -26,6 +27,6 @@ A self-supervised iEEG foundation model, pretrained on 5,310 hours of ECoG and S
 |---|---|---|---|
 | **DIVER-1-0.1s** (0.1 s patches) | `ieeg_pretrained_weights.pt` | iEEG | 12.72M |
 | **DIVER-1-1s** (1 s patches) | `ieeg_1s_pretrained_weights.pt` | iEEG | 13.03M |
-| **Joint 1 s model** (not in the current paper) | `i_eeg_pretrained_weights.pt` | iEEG + scalp EEG | 51.36M |
+| **Joint 1 s model** (from [arXiv v2](https://arxiv.org/abs/2512.19097v2), not in the current version) | `i_eeg_pretrained_weights.pt` | iEEG + scalp EEG | 51.36M |
 
 In the paper, DIVER-1-0.1s did best on Neuroprobe (short 1 s windows) and DIVER-1-1s did best on MAYO seizure detection (6 s windows).
