@@ -19,7 +19,7 @@ We build foundation models for brain recordings: intracranial EEG (iEEG) and sca
 | **DIVER-0:** [A Fully Channel Equivariant EEG Foundation Model](https://arxiv.org/abs/2507.14141) | ICML 2025 GenBio workshop (spotlight) | |
 | **DIVER-1:** [Scaling Intracranial EEG Foundation Models for Transferable Representations](https://arxiv.org/abs/2512.19097) | arXiv preprint | [Code](https://github.com/DIVER-Project/DIVER-1), [models](https://huggingface.co/DIVER-Project/DIVER-1) |
 | **DIVER-1.5** (also called PUPPET): [Rethinking Self-Supervised Learning for Intracranial EEG: Electrode-Origin Prediction](https://openreview.net/forum?id=JRCs5DMSdV) | ICLR 2027 | Coming soon |
-| [Decoding Working Memory Set Size from Human Spikes and Intracranial EEG with a Multimodal Model](https://openreview.net/pdf?id=yI1wfpT9Tb) | AAAI 2027 NeuroAI workshop (poster) | |
+| [Decoding Working Memory Set Size from Human Spikes and Intracranial EEG with a Multimodal Model](https://openreview.net/pdf?id=yI1wfpT9Tb) | AAAI 2027 workshop "Neuro for AI & AI for Neuro: Towards Multi-Modal Natural Intelligence" (NeuroAI 2.0), poster | |
 
 ## DIVER-1
 
