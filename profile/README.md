@@ -2,6 +2,16 @@
 
 We build foundation models for brain recordings: intracranial EEG (iEEG) and scalp EEG.
 
+## Model lineage
+
+**DIVER-0** (2025) → **DIVER-1** (2025) → **DIVER-1.5** (2026)
+
+| Model | Recordings | What it introduced |
+|---|---|---|
+| **DIVER-0** | Scalp EEG | Attention across all channels and time points at once, with results that don't depend on channel order |
+| **DIVER-1** | iEEG | Pretraining at scale (5,310 hours) by reconstructing masked signal, for any electrode layout |
+| **DIVER-1.5** | iEEG | A new training objective: predict which electrode each signal came from |
+
 ## Papers
 
 | Paper | Venue | Code and models |
