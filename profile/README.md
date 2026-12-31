@@ -2,11 +2,18 @@
 
 We build foundation models for brain recordings: intracranial EEG (iEEG) and scalp EEG.
 
+## Papers
+
+| Paper | Venue | Code and models |
+|---|---|---|
+| **DIVER-1.5:** [Rethinking Self-Supervised Learning for Intracranial EEG: Electrode-Origin Prediction](https://openreview.net/forum?id=JRCs5DMSdV) | ICLR 2027 | Coming soon |
+| **DIVER-1:** [Scaling Intracranial EEG Foundation Models for Transferable Representations](https://arxiv.org/abs/2512.19097) | arXiv preprint | [Code](https://github.com/DIVER-Project/DIVER-1), [models](https://huggingface.co/DIVER-Project/DIVER-1) |
+
 ## DIVER-1
 
 A self-supervised iEEG foundation model, pretrained on 5,310 hours of ECoG and SEEG.
 
-| | |
+| Resource | Link |
 |---|---|
 | **Paper** | [arXiv 2512.19097](https://arxiv.org/abs/2512.19097) |
 | **Code** | [DIVER-Project/DIVER-1](https://github.com/DIVER-Project/DIVER-1) |
