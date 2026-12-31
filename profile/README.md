@@ -1,0 +1,24 @@
+# DIVER Project
+
+We build foundation models for brain recordings: intracranial EEG (iEEG) and scalp EEG.
+
+## DIVER-1
+
+A self-supervised iEEG foundation model, pretrained on 5,310 hours of ECoG and SEEG.
+
+| | |
+|---|---|
+| **Paper** | [arXiv 2512.19097](https://arxiv.org/abs/2512.19097) |
+| **Code** | [DIVER-Project/DIVER-1](https://github.com/DIVER-Project/DIVER-1) |
+| **Models** | [Hugging Face: DIVER-Project/DIVER-1](https://huggingface.co/DIVER-Project/DIVER-1) |
+| **Neuroprobe fork** | [DIVER-Project/neuroprobe](https://github.com/DIVER-Project/neuroprobe), needed to run the Neuroprobe benchmark with DIVER-1 |
+
+### Which model should I use?
+
+| Model | File | Trained on | Size |
+|---|---|---|---|
+| **DIVER-1-0.1s** (0.1 s patches) | `ieeg_pretrained_weights.pt` | iEEG | 12.72M |
+| **DIVER-1-1s** (1 s patches) | `ieeg_1s_pretrained_weights.pt` | iEEG | 13.03M |
+| **Joint 1 s model** (not in the current paper) | `i_eeg_pretrained_weights.pt` | iEEG + scalp EEG | 51.36M |
+
+In the paper, DIVER-1-0.1s did best on Neuroprobe (short 1 s windows) and DIVER-1-1s did best on MAYO seizure detection (6 s windows).
